@@ -1,0 +1,20 @@
+{
+  "name": "lowkeysend-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Companion API for the LowkeySend official website (updates manifest, APK downloads, reviews & admin moderation).",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "zod": "^4.6.7"
+  }
+}

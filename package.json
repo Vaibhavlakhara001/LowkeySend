@@ -1,0 +1,11 @@
+{
+  "name": "lowkeysend-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LowkeySend website, API (local Express + Cloudflare Worker), and D1/SQLite schema.",
+  "scripts": {
+    "build:web": "npm --prefix website run build",
+    "dev:cf": "npx wrangler dev",
+    "deploy:cf": "npm --prefix website run build && npx wrangler deploy"
+  }
+}
